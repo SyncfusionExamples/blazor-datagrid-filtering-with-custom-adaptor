@@ -19,38 +19,37 @@ This sample demonstrates how to perform filtering operations in the Syncfusion [
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the solution file `FilteringWithCustomAdaptor.sln`.
-3. Restore all NuGet packages.
-4. Set the `FilteringWithCustomAdaptor` project as the startup project if required.
-5. Build the solution.
-6. Run the project using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`FilteringWithCustomAdaptor.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `FilteringWithCustomAdaptor.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd FilteringWithCustomAdaptor/FilteringWithCustomAdaptor
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-- `FilteringWithCustomAdaptor/FilteringWithCustomAdaptor/Pages/Index.razor` — contains the `SfGrid` implementation, `SfDataManager` configuration, `Order` model, sample data generation, and the `CustomAdaptor` implementation.
-- `FilteringWithCustomAdaptor/FilteringWithCustomAdaptor/Data/` — contains supporting data-related files used by the Blazor application.
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
