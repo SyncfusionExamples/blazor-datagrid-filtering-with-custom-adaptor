@@ -19,35 +19,37 @@ This sample demonstrates how to perform filtering operations in the Syncfusion [
 
 ## Prerequisites
 
-- Visual Studio 2022 (17.14 or later) / Visual Studio 2026, or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-The sample is a Blazor Web App using the Interactive Server render mode and the `Syncfusion.Blazor.Grid` and `Syncfusion.Blazor.Themes` NuGet packages (version 35.2.15). The theme stylesheet and grid script are loaded from the NuGet static web assets in `Components/App.razor`.
+## How to run the project
 
-## How to Run the Project
+**Visual Studio 2026**:
 
-**Visual Studio**
+* Checkout this project to a location in your disk.
+* Open the project (`FilteringWithCustomAdaptor.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-1. Clone or download the repository.
-2. Open the solution file `FilteringWithCustomAdaptor.slnx`.
-3. Restore all NuGet packages and build the solution.
-4. Run the project using `Ctrl+F5`.
+**Visual Studio Code**:
 
-**Visual Studio Code / .NET CLI**
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `FilteringWithCustomAdaptor.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-Open the local URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-- `Components/Pages/Home.razor` — contains the `SfGrid` implementation, `SfDataManager` configuration, `Order` model, sample data generation, and the `CustomAdaptor` implementation.
-- `Components/App.razor` — root component with the theme stylesheet and script references.
-- `Data/` — contains the weather forecast service used by the Fetch data page.
-- `Program.cs` — registers Razor components, interactive server rendering, and `AddSyncfusionBlazor()`.
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
